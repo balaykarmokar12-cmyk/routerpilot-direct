@@ -1,8 +1,8 @@
- name: Deploy Flutter Web
+name: Deploy Flutter Web
 
 on:
   push:
-    branches: [ main ]
+    branches: [ "main" ]
 
 permissions:
   contents: read
